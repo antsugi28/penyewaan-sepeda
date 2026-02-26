@@ -1,4 +1,4 @@
-# Anggi Septriana's Submission for Data Analyst Project (Dicoding) ✨
+Submission for Data Analyst Project (Dicoding) ✨
 
 ## Data Set Information
 ```
